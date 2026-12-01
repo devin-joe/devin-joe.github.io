@@ -18,7 +18,7 @@ class SiteFooter extends HTMLElement {
     connectedCallback() {
         this.innerHTML = `
         <footer>
-            <p>&copy; 2026 Devin Joe. All rights reserved.</p>
+            <p>&copy; 2026 Devin Joe. All rights reserved. This website is 100% human-made ;)</p>
         </footer>
         `;
     }
