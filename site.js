@@ -5,8 +5,8 @@ class SiteHeader extends HTMLElement {
             <a href="/"><h1>Devin Joe</h1></a>
             <nav>
                 <a href="/">Home</a>
-                <a href="/blog.html">Blog</a>
-                <a href="/linguistics.html">Linguistics Problems</a>
+                <a href="/blog">Blog</a>
+                <a href="/linguistics">Linguistics Problems</a>
             </nav>
         </header>
         `;
