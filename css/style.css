@@ -95,7 +95,8 @@ nav a {
     margin: 5px;
 }
 .splash-subtitle {
-    font-size: large;
+    font-size: 16pt;
+    font-weight: bold;
     text-align: center;
     color: #00000066;
     margin: 5px;
@@ -146,7 +147,7 @@ footer {
     display: flex;
     flex-direction: column;
     justify-content: left;
-    /* gap: 10px; */
+    gap: 10px;
     margin: 20px;
     padding: 0px 10px;
 }
