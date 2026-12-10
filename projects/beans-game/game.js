@@ -53,7 +53,7 @@ class World {
         this.isActive = true;
         this.isShown = true;
         this.backgroundImage = new Image();
-        this.backgroundImage.src = "images/map2.jpg";
+        this.backgroundImage.src = "/images/map2.jpg";
         this.gameArea = null;
         this.actorList = [];
     }
@@ -86,7 +86,7 @@ class World {
 }
 
 class Actor {
-    constructor(imageSrc = "images/beans0.png") {
+    constructor(imageSrc = "/images/beans0.png") {
         this.isActive = true;
         this.isShown = true;
         this.gameX = 0;

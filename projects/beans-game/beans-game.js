@@ -15,7 +15,7 @@ const CAMERA_Y_ANTICIPATION = 5;
  * An actor with a position in a custom reference frame.
  */
 class PositionActor extends Actor {
-    constructor(imageSrc = "images/beans0.png", x = 0, y = 0) {
+    constructor(imageSrc = "/images/beans0.png", x = 0, y = 0) {
         super(imageSrc);
         this.x = x;
         this.y = y;
@@ -48,7 +48,7 @@ class PositionActor extends Actor {
 }
 
 class MotionActor extends PositionActor {
-    constructor(imageSrc = "images/beans0.png", x = 0, y = 0) {
+    constructor(imageSrc = "/images/beans0.png", x = 0, y = 0) {
         super(imageSrc, x, y);
         this.xv = 0;
         this.yv = 0;
@@ -61,7 +61,7 @@ class MotionActor extends PositionActor {
 }
 
 class PhysicsActor extends MotionActor {
-    constructor(imageSrc = "images/beans0.png", x = 0, y = 0) {
+    constructor(imageSrc = "/images/beans0.png", x = 0, y = 0) {
         super(imageSrc, x, y);
     }
     isGrounded() {
@@ -137,7 +137,7 @@ class PhysicsActor extends MotionActor {
 }
 
 class Player extends PhysicsActor {
-    constructor(imageSrc = "images/beans0.png", x = 0, y = 0) {
+    constructor(imageSrc = "/images/beans0.png", x = 0, y = 0) {
         super(imageSrc, x, y);
     }
     act() {
@@ -173,14 +173,14 @@ class Player extends PhysicsActor {
 }
 
 class Ground extends PositionActor {
-    constructor(imageSrc = "images/beans0.png", x = 0, y = 0) {
+    constructor(imageSrc = "/images/beans0.png", x = 0, y = 0) {
         super(imageSrc, x, y);
     }
 }
 
 class Camera extends MotionActor {
     constructor(x, y) {
-        super("images/beans0.png", x, y);
+        super("/images/beans0.png", x, y);
         this.isShown = false;
     }
 
