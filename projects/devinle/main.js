@@ -12,7 +12,8 @@ let answer = "d"
 
 function updateBoard() {
     rows = gameBoard.getElementsByClassName("guess-row")
-    for (let i = 0; i < rows.length; i++) {
+    // for (let i = 0; i < rows.length; i++) {
+    for (let i = 0; i < 1; i++) {
         row = rows[i]
         boxes = row.getElementsByClassName("guess-box")
         for (let j = 0; j < boxes.length; j++) {
@@ -49,10 +50,10 @@ function hideResults() {
 }
 
 function copyResults() {
-    const text = `Devinle #${String(dayNumber)}
+    const text = `Devinle #${String(getDayNumber())}
 I guessed the secret Devin in 1 try! 💪
 🟩
-devinjoe.dev/devinle`
+https://devinjoe.dev/devinle`
     navigator.clipboard.writeText(text).then(() => {
         const originalText = resultsCopy.innerText
         resultsCopy.innerText = "Results copied!"
@@ -88,9 +89,18 @@ function submit() {
 
 function backspace() {
     if (gameOver) { return }
-    // TODO check if guess is valid
     guess.pop()
     updateBoard()
+}
+
+function getDayNumber() {
+    const startDate = new Date(2026, 11, 14);
+    const today = new Date();
+    startDate.setHours(0, 0, 0, 0);
+    today.setHours(0, 0, 0, 0);
+    const msPerDay = 1000 * 60 * 60 * 24;
+    const diffInMs = today - startDate;
+    return Math.floor(diffInMs / msPerDay) + 1;
 }
 
 document.addEventListener("keyup", (e) => {

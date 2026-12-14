@@ -2,17 +2,23 @@
     display: flex;
     flex-direction: column;
     align-items: center;
+    justify-content: space-between;
     padding: 20px;
     margin: 30px auto;
     background-color: #ffffff;
     border-radius: 20px;
     box-shadow: 0 0 10px #00000020;
+
+    /* I have no justification for this at all */
     max-width: 400px;
+    min-height: 320px;
 }
 
 #game-board {
     min-height: 100px;
     display: flex;
+    flex-direction: column;
+    gap: 10px;
     justify-content: space-between;
     margin: 10px;
 }
