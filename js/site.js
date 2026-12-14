@@ -14,6 +14,17 @@ class SiteHeader extends HTMLElement {
 }
 customElements.define('site-header', SiteHeader);
 
+class SiteLightHeader extends HTMLElement {
+    connectedCallback() {
+        this.innerHTML = `
+        <header>
+            <a href="/"><h1>Devin Joe</h1></a>
+        </header>
+        `;
+    }
+}
+customElements.define('site-light-header', SiteLightHeader);
+
 class SiteFooter extends HTMLElement {
     connectedCallback() {
         this.innerHTML = `
