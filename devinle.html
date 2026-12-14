@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Devinle</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/projects/devinle/devinle.css">
+    <script src="/js/site.js" defer></script>
+</head>
+<body>
+    <site-header></site-header>
+
+    <div class="content">
+        <div class="high-header">
+            <h2>Devinle</h2>
+            <p>Guess today’s secret Devin!</p>
+        </div>
+
+        <div class="game-cont">
+            <div id="game-board" class="game-board">
+                <div class="guess-row">
+                    <div class="guess-box guess-box-blank"></div>
+                </div>
+            </div>
+            <div id="input-board" class="input-board">
+                <div class="input-key" id="enter">ENTER</div>
+                <div class="input-key" id="devin"></div>
+                <div class="input-key" id="del">DEL</div>
+            </div>
+            <dialog id="results" class="results">
+                <div class="results-inside">
+                    <div class="right-align">
+                        <div id="results-close" class="results-close">
+                            <!-- <img src="/images/back_button.png" width="50px" alt=""> -->
+                            X
+                        </div>
+                    </div>
+                    <h2>You did it!</h2>
+                    <div class="result-row">
+                        <div class="result-box result-box-green"></div>
+                    </div>
+                    <p id="results-copy" class="results-copy">Click to copy results</p>
+                </div>
+            </dialog>
+        </div>
+
+        <section>
+            <p>hi</p>
+        </section>
+    </div>
+
+    <site-footer></site-footer>
+    <script src="/projects/devinle/main.js"></script>
+</body>
+</html>

@@ -128,9 +128,19 @@ canvas {
     margin: 30px auto;
     display: block;
 }
+.high-header {
+    margin: 30px auto -20px;
+}
 .high-header h2 {
-    margin: 30px auto -20px auto;
     color: #094187;
+}
+.high-header h1, h2, h3, p {
+    text-align: center;
+    margin: 0;
+}
+.game {
+    margin: 0px;
+    padding: 0px;
 }
 .content {
     flex: 1 0 auto;
