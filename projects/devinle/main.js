@@ -5,11 +5,23 @@ const resultsClose = document.getElementById("results-close")
 const resultsCopy = document.getElementById("results-copy")
 const resultsShow = document.getElementById("results-show")
 
-let guess = localStorage.getItem("guess")
-if (guess === null) {
-    guess = []
+const lastDay = parseInt(localStorage.getItem("dayNumber"), 10)
+const dayNumber = getDayNumber()
+if (lastDay != dayNumber) {
+    localStorage.removeItem("guess")
+    localStorage.removeItem("gameOver")
 }
-let gameOver = localStorage.getItem("gameOver")
+
+localStorage.setItem("dayNumber", dayNumber)
+
+const guessString = localStorage.getItem("guess")
+let guess = null
+if (guessString === null) {
+    guess = []
+} else {
+    guess = [...localStorage.getItem("guess")]
+}
+let gameOver = (localStorage.getItem("gameOver") === "true")
 if (gameOver === null) {
     gameOver = false
 }
@@ -44,7 +56,7 @@ function updateBoard() {
             showResults()
         }, 750)
     }
-    localStorage.setItem("guess", guess);
+    localStorage.setItem("guess", guess.join(""));
     localStorage.setItem("gameOver", gameOver);
 }
 
@@ -61,7 +73,7 @@ function hideResults() {
 }
 
 function copyResults() {
-    const text = `Devinle #${String(getDayNumber())}
+    const text = `Devinle #${String(dayNumber)}
 I guessed the secret Devin in 1 try! 💪
 🟩
 https://devinjoe.dev/devinle`
