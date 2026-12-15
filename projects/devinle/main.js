@@ -4,7 +4,6 @@ const results = document.getElementById("results")
 const resultsClose = document.getElementById("results-close")
 const resultsCopy = document.getElementById("results-copy")
 const resultsShow = document.getElementById("results-show")
-const dayNumber = 21 // TODO
 
 let guess = localStorage.getItem("guess")
 if (guess === null) {
