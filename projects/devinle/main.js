@@ -3,11 +3,17 @@ const inputBoard = document.getElementById("input-board")
 const results = document.getElementById("results")
 const resultsClose = document.getElementById("results-close")
 const resultsCopy = document.getElementById("results-copy")
+const resultsShow = document.getElementById("results-show")
 const dayNumber = 21 // TODO
 
-let guess = []
-let guesses = [guess]
-let gameOver = false
+let guess = localStorage.getItem("guess")
+if (guess === null) {
+    guess = []
+}
+let gameOver = localStorage.getItem("gameOver")
+if (gameOver === null) {
+    gameOver = false
+}
 let answer = "d"
 
 function updateBoard() {
@@ -39,10 +45,16 @@ function updateBoard() {
             showResults()
         }, 750)
     }
+    localStorage.setItem("guess", guess);
+    localStorage.setItem("gameOver", gameOver);
 }
 
 function showResults() {
     results.showModal()
+    resultsShow.classList.remove("hidden")
+    inputBoard.classList.add("hidden")
+    resultsShow.style.display = "block"
+    inputBoard.style.display = "none"
 }
 
 function hideResults() {
@@ -141,11 +153,6 @@ inputBoard.addEventListener("click", (e) => {
     else if (target.id === "enter") {
         key = "Enter"
     }
-
-    if (key === "Del") {
-        key = "Backspace"
-    } 
-
     document.dispatchEvent(new KeyboardEvent("keyup", {'key': key}))
 })
 
@@ -157,3 +164,9 @@ resultsCopy.addEventListener('click', () => {
     copyResults()
 })
 
+resultsShow.addEventListener('click', () => {
+    showResults()
+})
+
+// Update board once to display stored results
+updateBoard()
