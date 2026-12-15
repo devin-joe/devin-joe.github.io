@@ -117,13 +117,13 @@ function backspace() {
 }
 
 function getDayNumber() {
-    const startDate = new Date(2026, 11, 14);
-    const today = new Date();
-    startDate.setHours(0, 0, 0, 0);
-    today.setHours(0, 0, 0, 0);
+    const nyDate = Date.parse(new Date().toLocaleDateString("en-US", {
+        timeZone: "America/New_York"
+    }));
+    const startDate = new Date(2026, 11, 14)
+    const diffMs = nyDate - startDate
     const msPerDay = 1000 * 60 * 60 * 24;
-    const diffInMs = today - startDate;
-    return Math.floor(diffInMs / msPerDay) + 1;
+    return Math.floor(diffMs / msPerDay) + 1;
 }
 
 document.addEventListener("keyup", (e) => {
