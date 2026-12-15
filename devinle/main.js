@@ -76,7 +76,7 @@ function copyResults() {
     const text = `Devinle #${String(dayNumber)}
 I guessed the secret Devin in 1 try! 💪
 🟩
-https://devinjoe.dev/devinle`
+https://devinle.devinjoe.dev`
     navigator.clipboard.writeText(text).then(() => {
         const originalText = resultsCopy.innerText
         resultsCopy.innerText = "Results copied!"
