@@ -110,7 +110,7 @@ nav a {
 section {
     margin: 30px auto;
     padding: 20px;
-    max-width: 800px;
+    max-width: 780px;
     background-color: #ffffff;
     border-radius: 40px;
     box-shadow: 0 0 10px #00000020;
@@ -184,7 +184,8 @@ footer {
     flex-wrap: wrap;
 }
 .project {
-    flex: 1 0 auto;
+    /* flex: 1 0 auto; */
+    flex: 1;
     min-width: 200px;
     max-width: 400px;
     height: 150px;
