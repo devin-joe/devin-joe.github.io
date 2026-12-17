@@ -1,1 +1,1 @@
-beans 1
+beans 2
