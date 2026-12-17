@@ -18,7 +18,7 @@ class SiteLightHeader extends HTMLElement {
     connectedCallback() {
         this.innerHTML = `
         <header>
-            <a href="/"><h1>Devin Joe</h1></a>
+            <a href="https://devinjoe.dev"><h1>Devin Joe</h1></a>
         </header>
         `;
     }
