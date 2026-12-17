@@ -65,7 +65,7 @@ function copyResults() {
     const text = `Devinle UNLIMITED
     I guessed the secret Devin in 1 try! 💪
     🟩
-    https://devinle.devinjoe.dev`
+    https://devinle.devinjoe.dev/unlimited`
     navigator.clipboard.writeText(text).then(() => {
         const originalText = resultsCopy.innerText
         resultsCopy.innerText = "Results copied!"
