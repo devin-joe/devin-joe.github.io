@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Devinle</title>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../devinle.css">
+    <script src="../site.js" defer></script>
+</head>
+<body>
+    <site-light-header></site-light-header>
+
+    <div class="content">
+        <div class="outer-text">
+            <h2>Devinle <em class="rainbow-text"><b>UNLIMITED</b></em></h2>
+            <p>Guess the secret Devin!</p>
+        </div>
+
+        <div class="game-cont">
+            <div id="game-board" class="game-board">
+                <div class="guess-row">
+                    <div class="guess-box guess-box-blank"></div>
+                </div>
+                <div class="guess-row">
+                    <div class="guess-box guess-box-blank"></div>
+                </div>
+            </div>
+            <div id="input-board" class="input-board">
+                <div class="input-key" id="enter">ENTER</div>
+                <div class="input-key" id="devin"></div>
+                <div class="input-key" id="del">DEL</div>
+            </div>
+            <p id="results-copy" class="hidden clickable-text">Click to copy results</p>
+            <p id="reroll" class="hidden clickable-text">Reroll</p>
+            <dialog id="results" class="results">
+                <div class="results-inside">
+                    <div class="dialog-top">
+                        <div class="right-align">
+                            <div id="results-close" class="results-close">
+                                <!-- <img src="/images/back_button.png" width="50px" alt=""> -->
+                                X
+                            </div>
+                        </div>
+                        <div>
+                            <h2>You did it!</h2>
+                            <p>Devinle in 1 try 💪</p>
+                        </div>
+                    </div>
+                    <div class="result-row">
+                        <div class="result-box result-box-green"></div>
+                    </div>
+                    <p id="results-copy" class="clickable-text">Click to copy results</p>
+                </div>
+            </dialog>
+        </div>
+
+        <div class="outer-text">
+            <p><a href="./">Play Devinle Daily</a></p>
+        </div>
+
+        <!-- <section>
+            <p>hi</p>
+        </section> -->
+    </div>
+
+    <site-footer></site-footer>
+    <script src="./unlimited.js"></script>
+</body>
+</html>

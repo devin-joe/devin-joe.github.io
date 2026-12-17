@@ -139,3 +139,10 @@
     background-color: #11dd11;
     border-color: #00bb00;
 }
+
+.rainbow-text {
+    background-image: linear-gradient(to right, red, orange, yellow, green, blue, purple);
+    background-clip: text;
+    color: transparent;
+    display: inline-block;
+}

@@ -4,6 +4,7 @@ const results = document.getElementById("results")
 const resultsClose = document.getElementById("results-close")
 const resultsCopy = document.getElementById("results-copy")
 const resultsShow = document.getElementById("results-show")
+const playUnlimited = document.getElementById("play-unlimited")
 
 const lastDay = parseInt(localStorage.getItem("dayNumber"), 10)
 const dayNumber = getDayNumber()
@@ -63,8 +64,10 @@ function updateBoard() {
 function showResults() {
     results.showModal()
     resultsShow.classList.remove("hidden")
-    inputBoard.classList.add("hidden")
     resultsShow.style.display = "block"
+    playUnlimited.classList.remove("hidden")
+    playUnlimited.style.display = "block"
+    inputBoard.classList.add("hidden")
     inputBoard.style.display = "none"
 }
 

@@ -128,14 +128,14 @@ canvas {
     margin: 30px auto;
     display: block;
 }
-.high-header {
-    margin: 30px auto -20px;
+.outer-text {
+    margin: 30px auto 30px;
     text-align: center;
 }
-.high-header h2 {
+.outer-text h2 {
     color: #094187;
 }
-.high-header h2, .high-header p {
+.outer-text h2, .outer-text p {
     margin: 0;
 }
 .game {
